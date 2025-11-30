@@ -1,0 +1,140 @@
+/* Full-page background like the rest of your app */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ece9ff, #f3f0ff);
+}
+
+/* Main page wrapper */
+.item-page {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Page title */
+.item-page-title {
+  font-size: 1.8rem;
+  color: #4b0082;
+  margin-bottom: 1.5rem;
+}
+
+/* Image of item */
+.item-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* Description text */
+.item-description {
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 0 10px;
+  line-height: 1.5;
+}
+
+/* Error styling */
+.error {
+  color: red;
+  font-weight: bold;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.control-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+  width: 100%;
+  max-width: 300px; 
+}
+
+.control-buttons .contact-button {
+  flex: 1; 
+  text-align: center;
+}
+
+
+@media (max-width: 600px) {
+  .landing-page,
+  .sign-in-container,
+  .signup-container,
+  .forgot-password-container,
+  .hotel-page,
+  .item-page,
+  .permissions-container,
+  .shipping-page {
+    padding: 15px;
+  }
+
+  .logo {
+    height: auto;
+    width: 80px;
+  }
+
+  .search-input,
+  .input-field,
+  input,
+  textarea {
+    width: 100% !important;
+  }
+
+  .contact-button,
+  .form-buttons,
+  .reset-btn,
+  .signup-btn,
+  .sign-in-btn,
+  .sign-up-btn,
+  .forgot-password-btn,
+  .toggle-btn,
+  .deliver-now-button,
+  .claim-button,
+  .horizontal-list-button,
+  button {
+    width: 100% !important;
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .form-buttons-container,
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .inventory-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    width: 90% !important;
+  }
+
+  .permissions-table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+}
+

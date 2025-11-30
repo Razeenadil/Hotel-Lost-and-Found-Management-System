@@ -1,0 +1,221 @@
+/* Full-page background and font */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ece9ff, #f3f0ff);
+}
+
+/* Main container */
+.shipping-page {
+  width: 100%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+.shipping-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.shipping-header h1 {
+  font-size: 1.8rem;
+  color: #4b0082;
+}
+
+/* Delivery toggle buttons container */
+.delivery-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.toggle-btn {
+  background-color: #d7b3ff;         /* Normal soft purple like other buttons */
+  color: black;
+  border: 2px solid transparent;     /* No border by default */
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: border 0.2s ease, transform 0.2s ease;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+  border-color: #c59bff;             /* Slight border on hover */
+}
+
+/* Selected state adds a visible border */
+.toggle-btn.active {
+  border: 2px solid #7d13f7;         /* Highlight border on selected */
+}
+
+
+/* Address Card Styles */
+.address-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.address-card h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #4b0082;
+}
+
+/* Form inputs */
+.shipping-address label,
+.billing-address label,
+.pickup-info label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.shipping-address input,
+.billing-address input,
+.pickup-info input[type="date"],
+.pickup-info input[type="time"],
+.pickup-info input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+/* Billing toggle area */
+.billing-toggle {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+.delivery-footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Deliver/Schedule button */
+.deliver-now-button {
+  background-color: #d7b3ff;
+  color: #000;
+  border: none;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.deliver-now-button:hover {
+  background-color: #c59bff;
+  transform: scale(1.05);
+}
+
+/* Success and error messages */
+.success-message {
+  color: green;
+  background-color: #eaffea;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 600px) {
+  .landing-page,
+  .sign-in-container,
+  .signup-container,
+  .forgot-password-container,
+  .hotel-page,
+  .item-page,
+  .permissions-container,
+  .shipping-page {
+    padding: 15px;
+  }
+
+  .logo {
+    height: auto;
+    width: 80px;
+  }
+
+  .search-input,
+  .input-field,
+  input,
+  textarea {
+    width: 100% !important;
+  }
+
+  .contact-button,
+  .form-buttons,
+  .reset-btn,
+  .signup-btn,
+  .sign-in-btn,
+  .sign-up-btn,
+  .forgot-password-btn,
+  .toggle-btn,
+  .deliver-now-button,
+  .claim-button,
+  .horizontal-list-button,
+  button {
+    width: 100% !important;
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .form-buttons-container,
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .inventory-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    width: 90% !important;
+  }
+
+  .permissions-table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+}

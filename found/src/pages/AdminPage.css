@@ -1,0 +1,250 @@
+/* AdminPage.css */
+.landing-page {
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f7f5ff, #ebe9fc);
+    min-height: 100vh;
+    color: #333;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #4b0082;
+    margin-bottom: 20px;
+  }
+  
+  .logo {
+    display: block;
+    margin: 0 auto 30px auto;
+    height: 60px;
+  }
+  
+  .contact-button {
+    background-color: #d7b3ff;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px 10px 20px 0;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .contact-button:hover {
+    background-color: #c59bff;
+  }
+  
+  .search-input {
+    width: 160px;
+    height: 30px; /* Adjust this number to control vertical size */
+    font-size: 13px;
+    border: 1.5px solid #c7b5f5;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    transition: all 0.2s ease-in-out;
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .search-input::placeholder {
+    color: #999;
+    font-style: italic;
+  }
+  
+  .search-input:focus {
+    outline: none;
+    border-color: #7d13f7;
+    box-shadow: 0 0 6px rgba(125, 19, 247, 0.3);
+  }
+  
+  
+  .card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .horizontal-list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding: 8px;
+    background-color: #f8f5ff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    max-width: 100%;
+    scrollbar-width: thin;
+  }
+  
+  .horizontal-list::-webkit-scrollbar {
+    height: 6px;
+  }
+  
+  .horizontal-list::-webkit-scrollbar-thumb {
+    background-color: #c59bff;
+    border-radius: 4px;
+  }
+  
+  .horizontal-list-button {
+    flex: 0 0 auto;             /* Don’t stretch */
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 13px;
+    max-width: 180px;           /* Set a max width */
+    background-color: #e8dbff;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-overflow: ellipsis;    /* If text is too long */
+    overflow: hidden;
+    transition: background-color 0.2s ease;
+  }
+  
+  
+  .horizontal-list-button:hover {
+    background-color: #d0baff;
+  }
+  
+  
+  .form-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .form-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  }
+  
+  .form-content h2 {
+    text-align: center;
+    color: #4b0082;
+    margin-bottom: 20px;
+  }
+  
+  .form-content label {
+    display: block;
+    margin: 10px 0 6px;
+    font-weight: bold;
+    color: #444;
+    text-align: left;
+  }
+  
+  .form-content input,
+  .form-content textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  textarea {
+    resize: vertical;
+  }
+  
+  .form-buttons-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .form-buttons {
+    flex: 1;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #d7b3ff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .form-buttons:hover {
+    background-color: #c59bff;
+  }
+
+  @media (max-width: 600px) {
+    .landing-page,
+    .sign-in-container,
+    .signup-container,
+    .forgot-password-container,
+    .hotel-page,
+    .item-page,
+    .permissions-container,
+    .shipping-page {
+      padding: 15px;
+    }
+  
+    .logo {
+      height: auto;
+      width: 80px;
+    }
+  
+    .search-input,
+    .input-field,
+    input,
+    textarea {
+      width: 100% !important;
+    }
+  
+    .contact-button,
+    .form-buttons,
+    .reset-btn,
+    .signup-btn,
+    .sign-in-btn,
+    .sign-up-btn,
+    .forgot-password-btn,
+    .toggle-btn,
+    .deliver-now-button,
+    .claim-button,
+    .horizontal-list-button,
+    button {
+      width: 100% !important;
+      max-width: 100%;
+      font-size: 14px;
+    }
+  
+    .form-buttons-container,
+    .button-group {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .item-image {
+      width: 100% !important;
+      height: auto !important;
+    }
+  
+    .inventory-grid {
+      grid-template-columns: 1fr !important;
+    }
+  
+    .modal-content {
+      width: 90% !important;
+    }
+  
+    .permissions-table {
+      font-size: 12px;
+      overflow-x: auto;
+      display: block;
+    }
+  }
+  

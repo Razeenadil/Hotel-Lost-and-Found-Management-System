@@ -1,0 +1,181 @@
+/* Background matches other pages */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ece9ff, #f3f0ff);
+}
+
+/* Container */
+.permissions-container {
+  margin: 40px auto;
+  max-width: 850px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  color: #333;
+}
+
+/* Title */
+.permissions-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #4b0082;
+  margin-bottom: 1.5rem;
+}
+
+/* Table */
+.permissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.table-header {
+  background-color: #f1eaff;
+  color: #4b0082;
+  font-weight: bold;
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+.table-cell input[type="checkbox"] {
+  transform: translateY(3px);  /* Aligns vertically */
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #d7b3ff;       /* Optional: match your color theme */
+}
+/* Align checkboxes vertically with input fields */
+/* Make buttons sit side-by-side */
+.table-cell .contact-button {
+  display: inline-block;
+  margin: 4px 6px 4px 0;
+  margin-left: 6px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap; /* optional */
+}
+
+/* Input fields */
+.input-field {
+  width: 160px;          /* was 100%, now fixed size */
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.contact-button {
+  background-color: #d7b3ff;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 4px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-button:hover {
+  background-color: #c59bff;
+  transform: scale(1.05);
+}
+
+/* Add user button — centered */
+.add-user-button {
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+
+.error-message {
+  color: #d10000;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 15px 0;
+  background-color: #ffe0e0;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .landing-page,
+  .sign-in-container,
+  .signup-container,
+  .forgot-password-container,
+  .hotel-page,
+  .item-page,
+  .permissions-container,
+  .shipping-page {
+    padding: 15px;
+  }
+
+  .logo {
+    height: auto;
+    width: 80px;
+  }
+
+  .search-input,
+  .input-field,
+  input,
+  textarea {
+    width: 100% !important;
+  }
+
+  .contact-button,
+  .form-buttons,
+  .reset-btn,
+  .signup-btn,
+  .sign-in-btn,
+  .sign-up-btn,
+  .forgot-password-btn,
+  .toggle-btn,
+  .deliver-now-button,
+  .claim-button,
+  .horizontal-list-button,
+  button {
+    width: 100% !important;
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .form-buttons-container,
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .inventory-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    width: 90% !important;
+  }
+
+  .permissions-table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+}

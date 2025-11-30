@@ -1,0 +1,387 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ece9ff, #f3f0ff); /* match the rest */
+}
+
+
+/* Main hotel container */
+.hotel-page {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #e4d7ff; /* soft border to match gradient */
+}
+
+/* Headings */
+.hotel-page h1 {
+  font-size: 2rem;
+  color: #4b0082;
+  margin-bottom: 1rem;
+}
+
+.hotel-page h2.description {
+  font-size: 1.4rem;
+  color: #4b0082;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Paragraphs and layout blocks */
+.hotel-page p {
+  margin: 0.5rem 0;
+  text-align: left;
+  width: 100%;
+  color: #444;
+  line-height: 1.5;
+}
+
+.description {
+  width: 100%;
+  text-align: left;
+  font-weight: bold;
+}
+
+/* Hotel image */
+.hotel {
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Generic button style */
+.button-style {
+  background-color: #d7b3ff;
+  color: black;
+  border: none;
+  padding: 6px 12px;           /* Smaller padding */
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;             /* Smaller font size */
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  width: fit-content;          /* Only as wide as the content */
+  max-width: 150px;            /* Prevent stretching too wide */
+}
+
+
+.button-style:hover {
+  background-color: #c59bff;
+  transform: scale(1.03);
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal content container */
+.modal-content {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 90%;
+}
+
+/* Modal header */
+.modal-content h2 {
+  margin: 0 0 1rem;
+  color: #4b0082;
+}
+
+/* Form layout */
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content input,
+.modal-content textarea {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+
+
+
+/* Lost Items Inventory Section */
+.inventory-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Card styling for each lost item */
+.item-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inventory-header h2{
+  text-align: center;
+  color: #4b0082;
+}
+
+.no-items {
+  font-style: italic; 
+  text-align: center;
+  color: lightgray;
+}
+
+.item-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.item-card h3 {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.item-card p {
+  font-size: 0.95rem;
+  text-align: center;
+  margin: 0.25rem 0;
+  color: #444;
+}
+
+/* Lost item image */
+.item-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+/* Claim button styling */
+.claim-button {
+  background-color: #dda0dd;
+  color: black;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 20px;
+  font-weight: 500;
+  margin-top: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.claim-button:hover {
+  background-color: #d78dd7;
+  transform: scale(1.05);
+}
+
+.inventory-grid.single-item-flex {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.inventory-grid.single-item-flex .item-card {
+  max-width: 320px;
+}
+
+.contact-button {
+  background-color: #d7b3ff;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 10px 10px 20px 0;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.contact-button:hover {
+  background-color: #c59bff;
+}
+
+
+
+.form-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.form-content h2 {
+  text-align: center;
+  color: #4b0082;
+  margin-bottom: 20px;
+}
+
+.form-content label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: bold;
+  color: #444;
+}
+
+.form-content input,
+.form-content textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-buttons-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.form-buttons {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: #d7b3ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.form-buttons:hover {
+  background-color: #c59bff;
+}
+
+.control-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+  width: 100%;
+  max-width: 300px; 
+  margin: 0 auto 1rem auto;
+}
+
+.control-buttons .contact-button {
+  flex: 1; 
+  text-align: center;
+}
+
+
+@media (max-width: 600px) {
+  .landing-page,
+  .sign-in-container,
+  .signup-container,
+  .forgot-password-container,
+  .hotel-page,
+  .item-page,
+  .permissions-container,
+  .shipping-page {
+    padding: 15px;
+  }
+
+
+  .logo {
+    height: auto;
+    width: 80px;
+  }
+
+  .search-input,
+  .input-field,
+  input,
+  textarea {
+    width: 100% !important;
+  }
+
+  .contact-button,
+  .form-buttons,
+  .reset-btn,
+  .signup-btn,
+  .sign-in-btn,
+  .sign-up-btn,
+  .forgot-password-btn,
+  .toggle-btn,
+  .deliver-now-button,
+  .claim-button,
+  .horizontal-list-button,
+  button {
+    width: 100% !important;
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .form-buttons-container,
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .inventory-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    width: 90% !important;
+  }
+
+  .permissions-table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+}
